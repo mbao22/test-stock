@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Error</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .error-box { 
+            border: 1px solid #ff6b6b; 
+            padding: 20px; 
+            border-radius: 5px;
+            background-color: #fff6f6;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-box">
+        <h1>Error Retrieving {{ symbol }}</h1>
+        <p>{{ message }}</p>
+        <p>Possible reasons:</p>
+        <ul>
+            <li>Invalid stock symbol</li>
+            <li>Market data unavailable</li>
+            <li>Temporary API issue</li>
+        </ul>
+        <a href="/" style="color: #007bff;">&larr; Try another symbol</a>
+    </div>
+</body>
+</html>
